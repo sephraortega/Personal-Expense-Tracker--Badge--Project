@@ -1,1 +1,1 @@
-PASTE YOUR GITHUB REPOSITORY URL HERE (and make sure the instructor can access it)
+https://github.com/sephraortega/Personal-Expense-Tracker--Badge--Project.git
